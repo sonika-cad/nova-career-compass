@@ -9,25 +9,6 @@
 - **Practical Skill Timetable + Exam Mode:** Custom daily study schedule with milestone checkboxes and an "Exam / Busy Week Mode" toggle.
 
 ### Project Links
-- **Live Website:** https://lovable.app
-- **Demo Video:** []
-
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ed6a9013-a98a-4bb0-b17e-acd707ac4d30).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+- **Live Website:** https://nova-career-compass.lovable.app
+- **Demo Video:** https://drive.google.com/drive/folders/10SpydSnogWD-YwpCyU1pa0kSHupISK9w
+- 
