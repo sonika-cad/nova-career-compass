@@ -1,10 +1,17 @@
-# Nova Career Compass
+# CareerPath AI — Meet Nova, Your Empathetic AI Career Mentor
 
-"Build a sleek, modern dark-themed AI Career Development Platform web app called 'CareerPath AI' featuring an empathetic AI mentor named 'Nova' (deep dark navy/black background, glowing indigo and cyan glassmorphism cards, crisp white text). Include: 1) A welcoming Hero section asking 'What's on your mind about your career right now?' with a working chat input box, 4 clickable example prompt pills, and 3 interactive feature cards ('Career Discovery', 'Skill Gap Analysis', 'A Plan You'll Follow'). 2) Smart Conversational Intent Detection: when a student types or clicks a prompt, Nova automatically detects whether they are confused (showing 3 tailored career cards + a working 'Compare Careers' table) or already have a specific goal like Data Analyst, Web Developer, or UI/UX Designer (opening their full A-to-Z Blueprint directly). 3) Inside the Career Blueprint, include 'A Day in the Life' reality check and 3 fully working tabs: 'Skill Gap Analyzer' (existing strengths in green vs missing skills in amber), 'Smart Skill Timetable' (daily hours selector, working checkboxes with live progress bar, and an 'Exam / Busy Week Mode' toggle that lightens daily tasks), and 'Free Resources & Resume Mini-Projects'. 4) A working 'Copy / Download Roadmap' button. Ensure EVERY single button, card, tab, toggle, and input works smoothly in the browser without needing external paid API keys."
+**CareerPath AI** helps students answer three core questions: *"Where do I stand?"*, *"What skills do I need?"*, and *"What should I do next?"*
 
-This project was built with [Lovable](https://lovable.dev).
+### Key Features
+- **Smart Conversational Mentor (Nova):** Understands from natural student text whether they are confused or have a specific goal.
+- **Career Discovery & Side-by-Side Comparison:** Compares 3 tailored career paths across salary, timeline, and coding level.
+- **Skill Gap Analysis:** Shows existing strengths in green and exact missing skills in amber with free resources.
+- **Practical Skill Timetable + Exam Mode:** Custom daily study schedule with milestone checkboxes and an "Exam / Busy Week Mode" toggle.
 
-**Live app**: https://nova-career-compass.lovable.app
+### Project Links
+- **Live Website:** https://lovable.app
+- **Demo Video:** []
+
 
 ## Build with Lovable
 
